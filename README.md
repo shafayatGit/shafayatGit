@@ -37,7 +37,7 @@
 <div  >
 <div align="center">
  
-[![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shafayatGit&theme=jolly&hide_border=false&custom_title=Shafayat's%20Activity%20Graph&hide_border=true)](https://github.com/shafayatGit/github-readme-activity-graph)
+[![Shafayat's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shafayatGit&theme=rogue)](https://github.com/shafayatGit/github-readme-activity-graph)
 [![GitHub Streak](https://streak-stats.demolab.com/?user=shafayatGit&theme=synthwave)](https://git.io/streak-stats)
  <div >
 </div>
