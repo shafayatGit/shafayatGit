@@ -226,7 +226,7 @@ A food ordering and management application featuring a structured order workflow
 # 🔌 ℂ𝕠𝕟𝕟𝕖𝕔𝕥 𝕎𝕚𝕥𝕙 𝕄𝕖
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shafayat-hossain-patowary/" target="_blank">
+  <a href="https://www.linkedin.com/in/-shafayat/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:shafayathossain.drmc@gmail.com">
