@@ -194,16 +194,9 @@ A sustainability innovation platform that connects ideas and communities through
 A food ordering and management application featuring a structured order workflow from placement to preparation, readiness and delivery.
 
 - **Focus:** Order Management, Backend Development and Database Integration.
-
-### 💚 SoulNest
-
-A MERN-based matrimony platform with Firebase authentication and user-oriented application features.
-
-- **Stack:** MongoDB, Express.js, React, Node.js and Firebase.
-- **Repositories:** [Explore My GitHub](https://github.com/shafayatGit?tab=repositories).
-
+- **Live Project:** [EcoSpark Hub](https://foodhub-domain.vercel.app/).
 ---
-
+<br><br>
 # 📊 𝔾𝕚𝕥ℍ𝕦𝕓 𝕊𝕥𝕒𝕥𝕤
 <div align="center">
  
@@ -216,7 +209,7 @@ A MERN-based matrimony platform with Firebase authentication and user-oriented a
  <div >
 
 ---
-
+<br><br>
 ###
 <h1 align="left">🏅 ℂ𝕖𝕣𝕥𝕚𝕗𝕚𝕔𝕒𝕥𝕖𝕤</h1>
 
