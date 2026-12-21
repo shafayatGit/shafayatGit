@@ -194,7 +194,7 @@ A sustainability innovation platform that connects ideas and communities through
 A food ordering and management application featuring a structured order workflow from placement to preparation, readiness and delivery.
 
 - **Focus:** Order Management, Backend Development and Database Integration.
-- **Live Project:** [EcoSpark Hub](https://foodhub-domain.vercel.app/).
+- **Live Project:** [FoodHub](https://foodhub-domain.vercel.app/).
 ---
 <br><br>
 # 📊 𝔾𝕚𝕥ℍ𝕦𝕓 𝕊𝕥𝕒𝕥𝕤
